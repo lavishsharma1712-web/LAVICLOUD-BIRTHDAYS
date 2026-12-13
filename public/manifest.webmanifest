@@ -1,0 +1,20 @@
+{
+  "name": "LAVI CLOUD — Birthday Specials",
+  "short_name": "LAVI CLOUD",
+  "description": "A private, cinematic birthday space for Lavish: chats, statuses, calls and LAVI AI.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07060f",
+  "theme_color": "#07060f",
+  "categories": ["social", "communication"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
